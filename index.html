@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>TAREAS</title>
+</head>
+<body class="container w-4/5 mx-auto  bg-linear-to-r from-cyan-200  to-cyan-50  " >
+
+    <header class=" bg-[length:100%_100%] mb-8 border-dashed border-3 border-cyan-900 rounded-3xl mt-1  overflow-hidden   bg-[url(imagenes/retulo.png)] bg-center bg-no-repeat flex items-center justify-center 
+    
+       min-h-[90px]  min-h-[80px] py-4 px-4 sm:border-8 bg-[length:100%_100%]  sm:pr-16 md:py-9 lg:w-full md:justify-start md:pl-36 md:border-[15px]   lg:min-h-[150px]  
+
+            overflow-hidden lg:rounded-[60px] lg:min-h-[200px] lg:py-24 lg:w-[98%] lg:max-w-[1800px] 2xl:pl-44 "
+      >
+
+        
+        <h1 class="  text-center  text-cyan-900  font-black text-xl sm:text-xl md:text-4xl  md:pl-20 lg:text-5xl xl:text-7xl xl:pl-44  2xl:text-8xl 2xl:pl-52"
+        
+        >TAREAS</h1>
+
+
+
+    </header>
+
+
+    <main class=""  >
+
+        <details class="mb-20 ml-5">
+            <summary class=" bg-linear-to-r from-cyan-400  to-cyan-200  text-cyan-700 font-black rounded-2xl pt-1  text-xs sm:text-sm  md:text-sm lg:pt-5 pb-3 lg:text-xl ">Ejercicio 5.4.Tareas </summary>
+
+            <p class="ml-2">
+                Crea un programa que tenga el siguiente menú (4 botones):
+ 
+            </p>   
+
+
+                <ul class="list-disc ml-15 ">
+
+                    <li>Añadir tarea </li>  
+                     <li>Mostrar todas las tareas </li>
+                    <li> Eliminar tarea</li>
+                    <li>Salir de la aplicación: (Mostrará en la pantalla la palabra Gracias y deshabilitará todos los botones (ver ejercicio de Galletitas.)) </li> 
+                        
+                    
+                </ul>
+
+                <p> De esta manera tendremos un programa con un listado de tareas por hacer.   </p>
+
+        </details>
+
+            <div class="  flex flex-wrap  justify-center w-full   gap-3 w-full text-green-800 font-bold text-xs ">
+
+                <button class="  fond bold sm:px-1 md:px-3 md:text-sm lg:px-5 xl:px-10 xl:text-md 2xl:px-12 2xl:text-xl  border-solid border-cyan-900 rounded-3xl border-2 cursor-pointer transition-all duration-500 ease-in-out   bg-linear-to-r from-cyan-400  to-cyan-200   hover:bg-linear-to-r hover:from-blue-500  hover:to-cyan-200 "
+
+                 type="button" onclick="añadirtarea()">añadir tarea</button> 
+
+
+                  <button class="  fond bold sm:px-1 md:px-3 md:text-sm lg:px-5 xl:px-10 xl:text-md 2xl:px-12 2xl:text-xl border-solid border-cyan-900 rounded-3xl border-2 cursor-pointer  transition-all duration-500 ease-in-out   bg-linear-to-r from-cyan-400  to-cyan-200   hover:bg-linear-to-r hover:from-blue-500  hover:to-cyan-200 "
+
+                 type="button" onclick="mostrartodaslastareas()">mostrar todas las tareas</button> 
+
+
+                 <button class=" fond bold sm:px-1 md:px-3 md:text-sm lg:px-5 xl:px-10 xl:text-md 2xl:px-12 2xl:text-xl border-solid border-cyan-900 rounded-3xl border-2 cursor-pointer transition-all duration-500 ease-in-out   bg-linear-to-r from-cyan-400  to-cyan-200   hover:bg-linear-to-r hover:from-blue-500  hover:to-cyan-200 "
+
+                 type="button" onclick="eliminartarea()"> eliminar tarea</button> 
+
+                  <button class=" font-bold sm:px-1  md:px-3 md:text-sm lg:px-5 xl:px-10 xl:text-md 2xl:px-12 2xl:text-xl border-solid border-cyan-900 rounded-3xl border-2 cursor-pointer transition-all duration-500 ease-in-out   bg-linear-to-r from-cyan-400  to-cyan-200   hover:bg-linear-to-r hover:from-blue-500  hover:to-cyan-200 "
+
+                 type="button" onclick="salirdelaaplicacion()">salir de la aplicación</button> 
+
+                 </div>
+                
+
+                <p class="text-center text-green-600 font-bold text xl mt-16 lg:text-2xl   xl:text-2xl  2xl:text-4xl " id="resultado"></p>
+       
+       
+    </main>
+
+    <footer ></footer>
+     
+<script src="js/tareas.js"></script>
+     
+</body>
+</html>
